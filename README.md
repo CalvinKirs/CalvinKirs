@@ -10,8 +10,8 @@ On the [Apache Incubator](https://incubator.apache.org/) PMC, I help new communi
 
 #### Tools I built
 
+- [Flowveil](https://github.com/Flowveil/flowveil) helps me check which local files an AI agent and its subprocesses accessed and where they connected.
 - [TermSpace](https://github.com/CalvinKirs/TermSpace) keeps local shells running on macOS and lets me split and resize panes in one window.
-- [Pulse](https://github.com/CalvinKirs/Pulse) checks connections to Kerberos, Hive Metastore, and cloud storage.
 - [Plume](https://github.com/CalvinKirs/plume) lets me send mail from Gmail using my `@apache.org` address.
 - [Burrow](https://github.com/CalvinKirs/burrow) opens a folder of local Markdown files in Chrome with full-text search.
 
