@@ -10,7 +10,7 @@ I’m an open source engineer and a member of the [Apache Software Foundation](h
 #### Artificial Intelligence
 
 - **[Apache Sourcelume](https://sourcelume.apache.org/)** — Open infrastructure for verifiable AI training data provenance, including a metadata specification, attestation tools, and a reference registry.
-- **[Front Range](https://github.com/apache/frontrange)** — Infrastructure for training open-weight language models on organization-approved data, with verifiable provenance from training inputs to exported weights.
+- **[Apache FrontRange](https://github.com/apache/frontrange)** — Infrastructure for training open-weight language models on organization-approved data, with verifiable provenance from training inputs to exported weights.
 - **[Apache Magpie](https://github.com/apache/magpie)** — Agent skills for open source maintenance, code review, and contributor mentoring.
 
 #### Apache community
