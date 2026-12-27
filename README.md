@@ -1,21 +1,19 @@
 ### Hi, I’m Calvin 👋
 
-I’m an open source engineer working on **databases and AI**. I’m also a member of the [Apache Software Foundation](https://www.apache.org/).
+I’m an open source engineer working on **databases and AI**. I’m a member of the [Apache Software Foundation](https://www.apache.org/) and a mentor in the [Apache Incubator](https://incubator.apache.org/).
 
-My database work spans real-time analytics and distributed in-memory storage. In AI, I care about tracing models back to their training data and understanding what agents do on my machine.
+My interests include distributed databases, real-time analytics, AI training infrastructure, and model provenance.
 
-At home, I share a keyboard with three cats. They get priority.
+#### Databases
 
-#### Databases at Apache
+- **[Apache Doris](https://github.com/apache/doris)** — Distributed SQL database for real-time analytics.
+- **[Apache Geode](https://github.com/apache/geode)** — Distributed in-memory database for low-latency applications.
 
-- **[Apache Doris](https://github.com/apache/doris)** is a distributed SQL database for real-time analytics. For example, you can compare orders arriving right now with sales from the same hour last week.
-- **[Apache Geode](https://github.com/apache/geode)** is a distributed in-memory database. It partitions and replicates data across machines so applications can read and update shared state with low latency.
+#### Artificial Intelligence
 
-#### AI at Apache
-
-- **[Sourcelume](https://github.com/apache/sourcelume-spec)** defines a common format for recording who created a dataset, where it came from, and how it’s licensed. Training records link models to the datasets used to train them.
-- **[Front Range](https://github.com/apache/frontrange)** helps teams train open-weight models on approved data. Reviewers can trace exported weights back to the data, configuration, and training run, even offline.
-- **[Magpie](https://github.com/apache/magpie)** gives AI agents skills for open source maintenance. Agents can triage issues, review pull requests, and draft feedback for contributors. Maintainers decide what to publish.
+- **[Apache Sourcelume](https://sourcelume.apache.org/)** — Open infrastructure for verifiable AI training data provenance, including a metadata specification, attestation tools, and a reference registry.
+- **[Front Range](https://github.com/apache/frontrange)** — Infrastructure for training open-weight language models on organization-approved data, with verifiable provenance from training inputs to exported weights.
+- **[Apache Magpie](https://github.com/apache/magpie)** — Agent skills for open source maintenance, code review, and contributor mentoring.
 
 #### Apache community
 
