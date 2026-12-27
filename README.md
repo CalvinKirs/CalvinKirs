@@ -6,12 +6,10 @@ My database work spans real-time analytics and distributed in-memory storage. In
 
 At home, I share a keyboard with three cats. They get priority.
 
-#### Databases and data infrastructure
+#### Databases at Apache
 
 - **[Apache Doris](https://github.com/apache/doris)** is a distributed SQL database for real-time analytics. For example, you can compare orders arriving right now with sales from the same hour last week.
 - **[Apache Geode](https://github.com/apache/geode)** is a distributed in-memory database. It partitions and replicates data across machines so applications can read and update shared state with low latency.
-
-[SeaTunnel](https://github.com/apache/seatunnel) moves data between databases and other systems, [DolphinScheduler](https://github.com/apache/dolphinscheduler) orchestrates workflows, and [Wayang](https://github.com/apache/wayang) optimizes how jobs run across processing engines.
 
 #### AI at Apache
 
