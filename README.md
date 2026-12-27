@@ -10,9 +10,9 @@ I work on open source data infrastructure and I'm a member of the [Apache Softwa
 
 #### AI projects at Apache
 
-- **[Magpie](https://github.com/apache/magpie)** gives maintainers a set of skills for their AI agents. An agent can triage an issue, review a pull request, and draft feedback for a contributor. The maintainer decides what to post.
-- **[Sourcelume](https://github.com/apache/sourcelume-spec)** defines a common way to record where a dataset came from, how it’s licensed, and which models were trained on it. I [added the default PostgreSQL setup](https://github.com/apache/sourcelume-registry/pull/42) for the registry that stores those records.
-- **[Front Range](https://github.com/apache/frontrange)** traces model weights back to the training data and run that produced them. I [added `frontrange import`](https://github.com/apache/frontrange/pull/5) so you can benchmark a Hugging Face model offline and trace the result back to the exact files you used.
+- **[Magpie](https://github.com/apache/magpie)** gives AI agents skills for open source maintenance. Agents can triage issues, review pull requests, and draft feedback for contributors. Maintainers decide what to publish.
+- **[Sourcelume](https://github.com/apache/sourcelume-spec)** defines a machine-readable format for recording where datasets come from, who created them, and how they’re licensed. Training records link models to the datasets used to train them.
+- **[Front Range](https://github.com/apache/frontrange)** helps teams train open-weight models on approved data. Each export includes a record that lets reviewers trace the weights back to the data, configuration, and training run, even offline.
 
 #### Tools I built
 
