@@ -1,8 +1,6 @@
 ### Hi, I’m Calvin 👋
 
-I’m an open source engineer working on **databases and AI**. I’m a member of the [Apache Software Foundation](https://www.apache.org/) and a mentor in the [Apache Incubator](https://incubator.apache.org/).
-
-My interests include distributed databases, real-time analytics, AI training infrastructure, and model provenance.
+I’m an open source engineer and a member of the [Apache Software Foundation](https://www.apache.org/). My work focuses on **distributed databases**, real-time analytics, **AI training infrastructure**, and model provenance.
 
 #### Databases
 
@@ -17,7 +15,7 @@ My interests include distributed databases, real-time analytics, AI training inf
 
 #### Apache community
 
-- **PMC Member** · Apache [Doris](https://github.com/apache/doris) · [Sourcelume](https://github.com/apache/sourcelume-spec) · [Magpie](https://github.com/apache/magpie) · [Geode](https://github.com/apache/geode) · [Incubator](https://incubator.apache.org/) · [DolphinScheduler](https://github.com/apache/dolphinscheduler) · [SeaTunnel](https://github.com/apache/seatunnel) · [Wayang](https://github.com/apache/wayang)
+- **PMC Member** · Doris · Geode · Sourcelume · Magpie · [Incubator](https://incubator.apache.org/) · [DolphinScheduler](https://github.com/apache/dolphinscheduler) · [SeaTunnel](https://github.com/apache/seatunnel) · [Wayang](https://github.com/apache/wayang)
 - **Incubator Mentor** · [NullAway](https://incubator.apache.org/projects/nullaway.html) (Java nullness checker), [BifroMQ](https://github.com/apache/bifromq) (distributed MQTT broker), [GraphAr](https://github.com/apache/incubator-graphar) (file format for graph data)
 - **Previously mentored** · [Auron](https://github.com/apache/auron) (native vectorized execution for Spark SQL), [Baremaps](https://github.com/apache/incubator-baremaps) (toolkit for building maps and vector tiles)
 
@@ -31,3 +29,5 @@ My interests include distributed databases, real-time analytics, AI training inf
 #### Drawing with code
 
 [An Ink Journey](https://calvinkirs.github.io/ink-journey/) is an interactive ink landscape where you can draw and leave your seal. For [Lake Show](https://calvinkirs.github.io/lake-show/), I borrowed the idea of a Chinese handscroll to tell the story of the Lakers, from Minneapolis to Los Angeles.
+
+At home, I share a keyboard with three cats. They get priority.
