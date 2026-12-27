@@ -6,7 +6,9 @@ I work on open source data infrastructure and I'm a member of the [Apache Softwa
 
 I serve on the project management committees for [Doris](https://github.com/apache/doris), [Sourcelume](https://github.com/apache/sourcelume-spec), [Magpie](https://github.com/apache/magpie), [Geode](https://github.com/apache/geode), [DolphinScheduler](https://github.com/apache/dolphinscheduler), [SeaTunnel](https://github.com/apache/seatunnel), and [Wayang](https://github.com/apache/wayang).
 
-On the [Apache Incubator](https://incubator.apache.org/) PMC, I help new communities work through licensing, ship their first releases, and share the work of maintaining a project. I mentor [Auron](https://github.com/apache/auron), [BifroMQ](https://github.com/apache/bifromq), and [GraphAr](https://github.com/apache/incubator-graphar). I previously mentored [Baremaps](https://github.com/apache/incubator-baremaps).
+On the [Apache Incubator](https://incubator.apache.org/) PMC, I help new communities work through licensing, ship their first releases, and share the work of maintaining a project.
+
+I mentor [NullAway](https://incubator.apache.org/projects/nullaway.html), [BifroMQ](https://github.com/apache/bifromq), and [GraphAr](https://github.com/apache/incubator-graphar). I previously mentored [Auron](https://github.com/apache/auron) and [Baremaps](https://github.com/apache/incubator-baremaps).
 
 #### Tools I built
 
