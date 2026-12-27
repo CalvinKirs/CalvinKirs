@@ -1,20 +1,20 @@
 ### Hi, I'm Calvin 👋
 
-I'm an open source developer working on data infrastructure, and a Member of the [Apache Software Foundation](https://www.apache.org/). Most of my time goes to Apache projects. The rest goes to small tools I wish existed, and to three cats who consider my keyboard theirs. 🐈🐈🐈
+I work on open source data infrastructure and I'm a member of the [Apache Software Foundation](https://www.apache.org/). At home, I share a keyboard with three cats. They get priority.
 
 #### At Apache
 
-I'm a PMC Member of Apache [Doris](https://github.com/apache/doris), [Sourcelume](https://github.com/apache/sourcelume-spec), [Magpie](https://github.com/apache/magpie), [Geode](https://github.com/apache/geode), [DolphinScheduler](https://github.com/apache/dolphinscheduler), [SeaTunnel](https://github.com/apache/seatunnel) and [Wayang](https://github.com/apache/wayang).
+I serve on the project management committees for [Doris](https://github.com/apache/doris), [Sourcelume](https://github.com/apache/sourcelume-spec), [Magpie](https://github.com/apache/magpie), [Geode](https://github.com/apache/geode), [DolphinScheduler](https://github.com/apache/dolphinscheduler), [SeaTunnel](https://github.com/apache/seatunnel), and [Wayang](https://github.com/apache/wayang).
 
-I'm also a member of the [Apache Incubator](https://incubator.apache.org/) PMC, where I mentor podlings: new projects learning to work as Apache communities. In practice that means helping them get their first releases out, sort through licensing, and build a community that doesn't depend on any one person. *Community over code*, as we say.
+On the [Apache Incubator](https://incubator.apache.org/) PMC, I help new communities work through licensing, ship their first releases, and share the work of maintaining a project. I mentor [Auron](https://github.com/apache/auron), [BifroMQ](https://github.com/apache/bifromq), and [GraphAr](https://github.com/apache/incubator-graphar). I previously mentored [Baremaps](https://github.com/apache/incubator-baremaps).
 
-- Mentoring now: [Auron](https://github.com/apache/auron) (native vectorized execution for Spark SQL) · [BifroMQ](https://github.com/apache/bifromq) (distributed MQTT broker) · [GraphAr](https://github.com/apache/graphar) (file format for graph data)
-- Earlier: [Baremaps](https://github.com/apache/incubator-baremaps) (toolkit for building maps and vector tiles)
+#### Tools I built
 
-#### 🐇 Burrow
+- [TermSpace](https://github.com/CalvinKirs/TermSpace) keeps local shells running on macOS and lets me split and resize panes in one window.
+- [Pulse](https://github.com/CalvinKirs/Pulse) checks connections to Kerberos, Hive Metastore, and cloud storage.
+- [Plume](https://github.com/CalvinKirs/plume) lets me send mail from Gmail using my `@apache.org` address.
+- [Burrow](https://github.com/CalvinKirs/burrow) opens a folder of local Markdown files in Chrome with full-text search.
 
-I read a lot of Markdown, and Chrome shows it one raw file at a time. So I built [Burrow](https://github.com/CalvinKirs/burrow): open one local `.md` file and you get the whole folder, with a file tree, outline and full-text search. Everything stays on your machine.
+#### Drawing with code
 
-[![The same Markdown file in Chrome without and with Burrow](https://raw.githubusercontent.com/CalvinKirs/burrow/main/docs/images/before-after.png)](https://github.com/CalvinKirs/burrow)
-
-
+[An Ink Journey](https://calvinkirs.github.io/ink-journey/) is an interactive ink landscape where you can draw and leave your seal. For [Lake Show](https://calvinkirs.github.io/lake-show/), I borrowed the idea of a Chinese handscroll to tell the story of the Lakers, from Minneapolis to Los Angeles.
