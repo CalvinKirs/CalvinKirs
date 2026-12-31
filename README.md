@@ -1,33 +1,50 @@
-### Hi, I’m Calvin 👋
+## Hi, I’m Calvin Kirs 👋
 
-I’m an open source engineer and a member of the [Apache Software Foundation](https://www.apache.org/). My work focuses on **distributed databases**, real-time analytics, **AI training infrastructure**, and model provenance.
+I work on **distributed databases** and **AI infrastructure**. I’m a [member of the Apache Software Foundation][asf] and a mentor in the [Apache Incubator][Incubator].
 
-#### Databases
+### At Apache
 
-- **[Apache Doris](https://github.com/apache/doris)** — Distributed SQL database for real-time analytics.
-- **[Apache Geode](https://github.com/apache/geode)** — Distributed in-memory database for low-latency applications.
+| Project | Focus |
+| --- | --- |
+| **[Doris]** | Distributed SQL for real-time analytics and hybrid search |
+| **[Geode]** | Distributed in-memory storage for low-latency applications |
+| **[Front Range]** | Training open-weight models with provenance you can verify offline |
+| **[Sourcelume]** | Documenting the origins and licensing of AI training data |
+| **[Magpie]** | AI agent skills for code review, issue triage, and contributor mentoring |
 
-#### Artificial Intelligence
+**PMC member** · [Doris] · [Geode] · [Front Range] · [Sourcelume] · [Magpie] · [Wayang] · [Incubator]<br>
+**Incubator mentor** · [BifroMQ] · [GraphAr] · [NullAway]<br>
+**Previously mentored** · [Auron] (graduated September 2026) · [Baremaps]
 
-- **[Apache Sourcelume](https://sourcelume.apache.org/)** — Open infrastructure for verifiable AI training data provenance, including a metadata specification, attestation tools, and a reference registry.
-- **[Apache FrontRange](https://github.com/apache/frontrange)** — Infrastructure for training open-weight language models on organization-approved data, with verifiable provenance from training inputs to exported weights.
-- **[Apache Magpie](https://github.com/apache/magpie)** — Agent skills for open source maintenance, code review, and contributor mentoring.
+### Tools I built
 
-#### Apache community
+- **[TermSpace]** keeps terminal sessions running on macOS after you close the window.
+- **[Burrow]** lets you browse and search a folder of local Markdown files in Chrome.
+- **[Plume]** lets Apache contributors send mail from Gmail using their `@apache.org` address.
+- **[Clearleaf]** blocks ads and lets you hide distractions on a page.
 
-- **PMC Member** · Doris · Geode · Sourcelume · Magpie · [Incubator](https://incubator.apache.org/) · [DolphinScheduler](https://github.com/apache/dolphinscheduler) · [SeaTunnel](https://github.com/apache/seatunnel) · [Wayang](https://github.com/apache/wayang)
-- **Incubator Mentor** · [NullAway](https://incubator.apache.org/projects/nullaway.html) (Java nullness checker), [BifroMQ](https://github.com/apache/bifromq) (distributed MQTT broker), [GraphAr](https://github.com/apache/incubator-graphar) (file format for graph data)
-- **Previously mentored** · [Auron](https://github.com/apache/auron) (native vectorized execution for Spark SQL), [Baremaps](https://github.com/apache/incubator-baremaps) (toolkit for building maps and vector tiles)
+### Drawing with code
 
-#### Tools I built
-
-- [Flowveil](https://github.com/Flowveil/flowveil) helps me check which local files an AI agent and its subprocesses accessed and where they connected.
-- [TermSpace](https://github.com/CalvinKirs/TermSpace) keeps local shells running on macOS and lets me split and resize panes in one window.
-- [Plume](https://github.com/CalvinKirs/plume) lets me send mail from Gmail using my `@apache.org` address.
-- [Burrow](https://github.com/CalvinKirs/burrow) opens a folder of local Markdown files in Chrome with full-text search.
-
-#### Drawing with code
-
-[An Ink Journey](https://calvinkirs.github.io/ink-journey/) is an interactive ink landscape where you can draw and leave your seal. For [Lake Show](https://calvinkirs.github.io/lake-show/), I borrowed the idea of a Chinese handscroll to tell the story of the Lakers, from Minneapolis to Los Angeles.
+In [An Ink Journey], you can paint an ink landscape and leave your seal. For [Lake Show], I turned the Lakers’ journey from Minneapolis to Los Angeles into a Chinese handscroll.
 
 At home, I share a keyboard with three cats. They get priority.
+
+[asf]: https://people.apache.org/phonebook.html?uid=kirs
+[Incubator]: https://incubator.apache.org/
+[Doris]: https://github.com/apache/doris
+[Geode]: https://github.com/apache/geode
+[Front Range]: https://github.com/apache/frontrange
+[Sourcelume]: https://sourcelume.apache.org/
+[Magpie]: https://github.com/apache/magpie
+[Auron]: https://incubator.apache.org/projects/auron.html
+[Wayang]: https://github.com/apache/wayang
+[BifroMQ]: https://incubator.apache.org/projects/bifromq.html
+[GraphAr]: https://incubator.apache.org/projects/graphar.html
+[NullAway]: https://incubator.apache.org/projects/nullaway.html
+[Baremaps]: https://incubator.apache.org/projects/baremaps.html
+[TermSpace]: https://github.com/CalvinKirs/TermSpace
+[Burrow]: https://github.com/CalvinKirs/burrow
+[Plume]: https://github.com/CalvinKirs/plume
+[Clearleaf]: https://github.com/CalvinKirs/clearleaf
+[An Ink Journey]: https://calvinkirs.github.io/ink-journey/
+[Lake Show]: https://calvinkirs.github.io/lake-show/
